@@ -1,0 +1,257 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anderson Insurance Group Producer Report</title>
+<style>
+:root { --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --color-bg:#f7f6f2; --color-panel:#ffffff; --color-fg:#1f1e1b; --color-fg-muted:#6b675e; --color-border-line:#e3e0d7;
+  --color-ok:#2f7d4f; --color-warn:#a2541b; --color-bad:#b3261e;
+  --cds-gap-xs:6px; --cds-gap-sm:10px; --cds-gap-md:14px; --cds-gap-lg:20px; --cds-gap-xl:32px;
+  --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:18px; --cds-radius:10px;
+  --cds-font-size-title:34px; --cds-font-size-heading:22px; --cds-font-size-body:17px; --cds-font-size-caption:15px; --cds-font-weight-medium:600;
+  color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --color-bg:#1b1a17; --color-panel:#24231f; --color-fg:#ecebe6; --color-fg-muted:#a6a298; --color-border-line:#3a3832; --color-ok:#5fbf86; --color-warn:#e0955a; --color-bad:#f07a70; color-scheme: dark; } }
+:root[data-theme="dark"] { --color-bg:#1b1a17; --color-panel:#24231f; --color-fg:#ecebe6; --color-fg-muted:#a6a298; --color-border-line:#3a3832; --color-ok:#5fbf86; --color-warn:#e0955a; --color-bad:#f07a70; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: 17px; }
+.rose-page { max-width: 1480px; margin: 0 auto; padding: 28px 16px 48px; }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head><body><div class="rose-page">
+<script type="application/json" id="rose-data">{"data": {"production": [{"month": "2026-11", "period": "Month", "code": "AD1", "agent": "Andres Dominguez", "policies": "13", "premium": "21124.0", "pct_of_policies": "0.0695"}, {"month": "2026-11", "period": "Year to date", "code": "AD1", "agent": "Andres Dominguez", "policies": "417", "premium": "634090.14", "pct_of_policies": "0.11900000000000001"}, {"month": "2026-11", "period": "Month", "code": "BAG", "agent": "Brennan Gregory", "policies": "34", "premium": "74387.21", "pct_of_policies": "0.1818"}, {"month": "2026-11", "period": "Year to date", "code": "BAG", "agent": "Brennan Gregory", "policies": "734", "premium": "1271037.26", "pct_of_policies": "0.2095"}, {"month": "2026-11", "period": "Month", "code": "BDH", "agent": "Ben Hammond", "policies": "8", "premium": "10313.0", "pct_of_policies": "0.042800000000000005"}, {"month": "2026-11", "period": "Year to date", "code": "BDH", "agent": "Ben Hammond", "policies": "147", "premium": "177997.49", "pct_of_policies": "0.042"}, {"month": "2026-11", "period": "Month", "code": "CIP", "agent": "Carlos Padilla", "policies": "24", "premium": "58156.09", "pct_of_policies": "0.1283"}, {"month": "2026-11", "period": "Year to date", "code": "CIP", "agent": "Carlos Padilla", "policies": "388", "premium": "861157.1", "pct_of_policies": "0.1104"}, {"month": "2026-11", "period": "Month", "code": "LAA", "agent": "Lance Anderson", "policies": "39", "premium": "45849.12", "pct_of_policies": "0.2086"}, {"month": "2026-11", "period": "Year to date", "code": "LAA", "agent": "Lance Anderson", "policies": "808", "premium": "1147530.62", "pct_of_policies": "0.2306"}, {"month": "2026-11", "period": "Month", "code": "LRG", "agent": "Landon Gregory", "policies": "28", "premium": "30787.21", "pct_of_policies": "0.1497"}, {"month": "2026-11", "period": "Year to date", "code": "LRG", "agent": "Landon Gregory", "policies": "372", "premium": "462884.79", "pct_of_policies": "0.10619999999999999"}, {"month": "2026-11", "period": "Month", "code": "PFS", "agent": "Parker Simonsen", "policies": "35", "premium": "37290.33", "pct_of_policies": "0.18719999999999998"}, {"month": "2026-11", "period": "Year to date", "code": "PFS", "agent": "Parker Simonsen", "policies": "538", "premium": "759953.38", "pct_of_policies": "0.1535"}, {"month": "2026-11", "period": "Month", "code": "VJE", "agent": "Victor Escudero", "policies": "6", "premium": "6738.0", "pct_of_policies": "0.0321"}, {"month": "2026-11", "period": "Year to date", "code": "VJE", "agent": "Victor Escudero", "policies": "98", "premium": "212641.23", "pct_of_policies": "0.027999999999999997"}], "retention": [{"month": "2026-11", "code": "AD1", "agent": "Andres Dominguez", "retention": "0.8681", "starting_policies": "1425", "new_customers": "160", "current_policies": "1397", "benchmark": "0.87"}, {"month": "2026-11", "code": "BAG", "agent": "Brennan Gregory", "retention": "0.8754000000000001", "starting_policies": "2808", "new_customers": "273", "current_policies": "2731", "benchmark": "0.87"}, {"month": "2026-11", "code": "BDH", "agent": "Ben Hammond", "retention": "1.0", "starting_policies": "3", "new_customers": "91", "current_policies": "94", "benchmark": "0.87"}, {"month": "2026-11", "code": "CIP", "agent": "Carlos Padilla", "retention": "0.8316", "starting_policies": "1158", "new_customers": "153", "current_policies": "1116", "benchmark": "0.87"}, {"month": "2026-11", "code": "LAA", "agent": "Lance Anderson", "retention": "0.8948999999999999", "starting_policies": "3548", "new_customers": "388", "current_policies": "3563", "benchmark": "0.87"}, {"month": "2026-11", "code": "LRG", "agent": "Landon Gregory", "retention": "0.8482", "starting_policies": "1337", "new_customers": "164", "current_policies": "1298", "benchmark": "0.87"}, {"month": "2026-11", "code": "PFS", "agent": "Parker Simonsen", "retention": "0.8682", "starting_policies": "1972", "new_customers": "266", "current_policies": "1978", "benchmark": "0.87"}, {"month": "2026-11", "code": "VJE", "agent": "Victor Escudero", "retention": "0.7318000000000001", "starting_policies": "179", "new_customers": "60", "current_policies": "191", "benchmark": "0.87"}]}}</script>
+<script>
+/* Stand-in for the Claude dashboard runtime: serves the saved data and runs the page's own drawing code. */
+(function () {
+  const RAW = JSON.parse(document.getElementById('rose-data').textContent);
+  window.SIG = { checks: RAW.checks || {}, db: null, canEdit: false, me: null };
+  const loaders = {}, calcs = {}, draws = {}, cache = {};
+  function get(id) {
+    if (cache[id]) return cache[id];
+    if (calcs[id]) {
+      const c = calcs[id];
+      const args = (c.inputs || []).map((i) => { const v = get(i); return v.status === 'ok' ? v.data : (calcs[i] ? null : []); });
+      try { cache[id] = { status: 'ok', data: c.fn(...args) }; }
+      catch (e) { console.error(id, e); cache[id] = { status: 'error', data: null, message: String(e) }; }
+      return cache[id];
+    }
+    if (Object.prototype.hasOwnProperty.call(RAW.data, id)) {
+      let d = RAW.data[id];
+      if (loaders[id]) {
+        try { d = loaders[id].fn({ answer: d, text: JSON.stringify(d) }); }
+        catch (e) { console.error(id, e); return (cache[id] = { status: 'error', data: [], message: String(e) }); }
+      }
+      return (cache[id] = { status: 'ok', data: d });
+    }
+    return { status: 'missing', data: [] };
+  }
+  function run(name) {
+    const fn = draws[name]; if (!fn) return;
+    document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => { try { fn(el); } catch (e) { console.error(name, e); } });
+  }
+  window.dash = {
+    data: (id) => Object.assign({ refreshing: false, meta: {} }, get(id)),
+    calc: (id, spec) => { calcs[id] = spec; },
+    loader: (id, spec) => { loaders[id] = spec; },
+    draw: (name, fn) => { if (typeof fn === 'function') draws[name] = fn; else run(name); },
+    onData: (fn) => { try { fn(); } catch (e) { console.error(e); } },
+    refresh: () => {}, params: () => ({}), setParams: () => {}, resetParams: () => {}, setLink: () => {},
+    colors: ['#21418a', '#2f7d4f', '#a2541b', '#8a6d12', '#6b675e'],
+    _runAll: () => Object.keys(draws).forEach(run)
+  };
+})();
+</script>
+<style>
+.pr { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.pr-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; line-height: 1.15; }
+.pr-sub { margin: 4px 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.pr-take { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-body); line-height: 1.5; max-width: 80ch; }
+.pr-take b { font-weight: var(--cds-font-weight-medium); }
+.pr-tabs { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 3px; gap: 2px; background: var(--color-panel); align-self: flex-start; }
+.pr-tab { font: inherit; font-size: var(--cds-font-size-caption); border: 0; background: none; color: var(--color-fg-muted); padding: 5px 14px; border-radius: 999px; cursor: pointer; }
+.pr-tab.on { background: var(--color-fg); color: var(--color-bg); }
+.pr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--cds-gap-md); }
+.pr-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.pr-tile .lbl { font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--color-fg-muted); }
+.pr-tile .val { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: 4px; }
+.pr-tile .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
+.pr-sec { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+.pr-sec h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+.pr-sec .help { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.pr-wrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-panel); }
+.pr-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.pr-table th { text-align: left; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: 8px 12px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.pr-table td { padding: 10px 12px; border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+.pr-table tr:last-child td { border-bottom: 0; }
+.pr-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pr-table th.num { text-align: right; }
+.pr-table .rank { color: var(--color-fg-muted); width: 2rem; font-variant-numeric: tabular-nums; }
+.pr-table .code { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-left: 6px; }
+.pr-bar { height: 10px; border-radius: 3px; min-width: 2px; }
+.pr-barcell { width: 30%; min-width: 90px; }
+.pr-ret.below { color: var(--color-bad); }
+.pr-ret.above { color: var(--color-ok); }
+.pr-note { font-size: 12.5px; color: var(--color-fg-muted); margin: 0; }
+.pr [data-dash-source-state=refreshing] { opacity: .5; }
+</style>
+
+<div class="pr">
+  <header id="top">
+    <h1 class="pr-title">Anderson Insurance Group Producer Report</h1>
+    <p class="pr-sub"><a href="../" style="color:inherit">&larr; Back to Client Dashboard</a> · Production and retention by agent · from Anderson's monthly sales team reports</p>
+    <p class="pr-take" data-draw="take">—</p>
+  </header>
+
+  <div class="pr-tabs" role="tablist" aria-label="Period" id="period">
+    <button type="button" class="pr-tab on" data-period="Month" role="tab" aria-selected="true"><span data-draw="tab-month"></span></button>
+    <button type="button" class="pr-tab" data-period="Year to date" role="tab" aria-selected="false">Year to Date</button>
+  </div>
+
+  <div class="pr-tiles" id="tiles">
+    <div class="pr-tile"><div class="lbl">Premium Added</div><div class="val" data-draw="k-premium" data-source="totals">—</div><div class="note" data-draw="k-note-a"></div></div>
+    <div class="pr-tile"><div class="lbl">Policies Written</div><div class="val" data-draw="k-policies" data-source="totals">—</div><div class="note" data-draw="k-note-b"></div></div>
+    <div class="pr-tile"><div class="lbl">Agency Retention</div><div class="val" data-draw="k-retention" data-source="ret_totals" data-field="retention" data-row="0">—</div><div class="note" data-draw="k-ret-note"></div></div>
+  </div>
+
+  <section class="pr-sec" id="producers">
+    <div><h2>Producer Leaderboard</h2><p class="help">Ranked by premium. Share is each agent's share of the agency's policies, as in Anderson's report.</p></div>
+    <div class="pr-wrap">
+      <table class="pr-table" data-source="by_agent" data-row-key="key">
+        <thead><tr><th class="rank">#</th><th data-field="agent">Agent</th><th class="num" data-field="policies">Policies</th><th class="num" data-field="premium">Premium</th><th class="num" data-field="pct_of_policies">Share of Policies</th><th class="pr-barcell"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Premium bar</span></th></tr></thead>
+        <tbody data-draw="leaderboard"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="pr-sec" id="retention">
+    <div><h2>Retention by Agent</h2><p class="help" data-draw="ret-help"></p></div>
+    <div class="pr-wrap">
+      <table class="pr-table" data-source="ret_latest" data-row-key="code">
+        <thead><tr><th data-field="agent">Agent</th><th class="num" data-field="retention">Retention</th><th class="num" data-field="starting_policies">Starting Policies</th><th class="num" data-field="new_customers">New Customers</th><th class="num" data-field="current_policies">Current Policies</th></tr></thead>
+        <tbody data-draw="retention"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="pr-note">Updated each month from the sales team report Stephanie Palma sends Lance Anderson.</p>
+</div>
+
+<script>
+window.prState = window.prState || { period: 'Month' };
+const prMoney = (v) => (v == null || isNaN(v)) ? '—' : '$' + d3.format(',.0f')(v);
+const prPct = (v) => (v == null || isNaN(v)) ? '—' : d3.format('.1%')(v);
+const prEl = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+const prMonthName = (m) => m ? d3.utcFormat('%B %Y')(new Date(m + '-01T00:00:00Z')) : '';
+
+dash.calc('latest', {
+  inputs: ['production'],
+  title: 'Latest month rows',
+  description: 'Production rows from the most recent monthly report.',
+  fn: (production) => {
+    const last = d3.max(production, (r) => r.month);
+    return production.filter((r) => r.month === last).map((r) => ({ ...r, policies: +r.policies, premium: +r.premium, pct_of_policies: +r.pct_of_policies }));
+  }
+});
+dash.calc('by_agent', {
+  inputs: ['latest'],
+  title: 'Agent ranking',
+  description: 'Each agent in the latest report, by period, ranked by premium.',
+  fn: (latest) => {
+    const out = [];
+    for (const [period, rows] of d3.groups(latest || [], (r) => r.period)) {
+      rows.slice().sort((a, b) => b.premium - a.premium || b.policies - a.policies).forEach((r, i) => {
+        out.push({ key: period + '|' + r.code, period, rank: i + 1, code: r.code, agent: r.agent, policies: r.policies, premium: r.premium, pct_of_policies: r.pct_of_policies, month: r.month });
+      });
+    }
+    return out;
+  }
+});
+dash.calc('totals', {
+  inputs: ['latest'],
+  title: 'Period totals',
+  description: 'Agency policies and premium for the month and year to date, and the top agent by premium.',
+  fn: (latest) => d3.groups(latest || [], (r) => r.period).map(([period, rows]) => {
+    const top = rows.slice().sort((a, b) => b.premium - a.premium)[0];
+    return { period, month: rows[0].month, policies: d3.sum(rows, (r) => r.policies), premium: d3.sum(rows, (r) => r.premium), agents: rows.length, leader: top ? top.agent : '' };
+  })
+});
+dash.calc('ret_latest', {
+  inputs: ['retention'],
+  title: 'Latest retention',
+  description: 'Retention rows from the most recent monthly report.',
+  fn: (retention) => {
+    const last = d3.max(retention, (r) => r.month);
+    return retention.filter((r) => r.month === last).map((r) => ({ ...r, retention: +r.retention, starting_policies: +r.starting_policies, new_customers: +r.new_customers, current_policies: +r.current_policies, benchmark: +r.benchmark }));
+  }
+});
+dash.calc('ret_totals', {
+  inputs: ['ret_latest'],
+  title: 'Agency retention',
+  description: 'Agency retention: policies kept from the starting book across all agents (current minus new customers, over starting policies), with the benchmark.',
+  fn: (rows) => {
+    const start = d3.sum(rows, (r) => r.starting_policies), cur = d3.sum(rows, (r) => r.current_policies), nw = d3.sum(rows, (r) => r.new_customers);
+    return [{ retention: start ? Math.round(10000 * (cur - nw) / start) / 10000 : null, benchmark: rows.length ? rows[0].benchmark : null, below: rows.filter((r) => r.retention < r.benchmark).length, agents: rows.length }];
+  }
+});
+
+document.querySelectorAll('.pr-tab').forEach((b) => b.addEventListener('click', () => {
+  window.prState.period = b.getAttribute('data-period');
+  document.querySelectorAll('.pr-tab').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+  ['k-premium', 'k-policies', 'k-note-a', 'k-note-b', 'leaderboard'].forEach((n) => dash.draw(n));
+}));
+
+const prTot = (period) => { const t = dash.data('totals'); return t.status === 'ok' && Array.isArray(t.data) ? t.data.find((r) => r.period === period) : null; };
+const prRet = () => { const t = dash.data('ret_totals'); return t.status === 'ok' && Array.isArray(t.data) ? t.data[0] : null; };
+
+dash.draw('tab-month', (el) => { const r = prTot('Month'); el.textContent = r ? d3.utcFormat('%B')(new Date(r.month + '-01T00:00:00Z')) : 'Month'; });
+dash.draw('take', (el) => {
+  const m = prTot('Month'), y = prTot('Year to date');
+  if (!m) { el.textContent = '—'; return; }
+  el.replaceChildren();
+  const b = (text, field, period) => { const n = prEl('b', null, text); n.setAttribute('data-source', 'totals'); n.setAttribute('data-field', field); n.setAttribute('data-where', 'period=' + encodeURIComponent(period)); return n; };
+  el.append(prMonthName(m.month) + ': ', b(d3.format(',')(m.policies), 'policies', 'Month'), ' policies and ', b(prMoney(m.premium), 'premium', 'Month'), ' in premium added. ', b(m.leader, 'leader', 'Month'), ' led the month');
+  if (y) el.append('; year to date the agency has ', b(d3.format(',')(y.policies), 'policies', 'Year to date'), ' policies and ', b(prMoney(y.premium), 'premium', 'Year to date'), ' in annual premium and fees.');
+  else el.append('.');
+});
+
+const prTile = (field, fmt) => (el) => {
+  const p = window.prState.period; const r = prTot(p);
+  el.setAttribute('data-field', field); el.setAttribute('data-where', 'period=' + encodeURIComponent(p));
+  el.textContent = r ? fmt(r[field]) : '—';
+};
+dash.draw('k-premium', prTile('premium', prMoney));
+dash.draw('k-policies', prTile('policies', (v) => d3.format(',')(v)));
+const prNote = (el) => { const r = prTot(window.prState.period); el.textContent = window.prState.period === 'Month' ? (r ? prMonthName(r.month) : '') : 'Annual premium + fees, this year'; };
+dash.draw('k-note-a', prNote);
+dash.draw('k-note-b', prNote);
+dash.draw('k-retention', (el) => { const r = prRet(); el.textContent = r && r.retention != null ? prPct(r.retention) : '—'; });
+dash.draw('k-ret-note', (el) => { const r = prRet(); el.textContent = r ? (r.benchmark ? prPct(r.benchmark) + ' benchmark · ' : '') + r.below + ' of ' + r.agents + ' agents below' : ''; });
+
+dash.draw('leaderboard', (tb) => {
+  const d = dash.data('by_agent');
+  tb.replaceChildren();
+  if (d.status !== 'ok' || !Array.isArray(d.data)) { if (d.status !== 'loading') { const tr = prEl('tr'); const td = prEl('td', null, 'Failed to load'); td.colSpan = 6; tr.append(td); tb.append(tr); } return; }
+  const rows = d.data.filter((r) => r.period === window.prState.period);
+  const max = d3.max(rows, (r) => r.premium) || 1;
+  for (const r of rows) {
+    const tr = prEl('tr'); tr.setAttribute('data-key', encodeURIComponent(r.key));
+    const name = prEl('td', null, r.agent); name.append(prEl('span', 'code', r.code));
+    const bar = prEl('td', 'pr-barcell'); const b = prEl('div', 'pr-bar'); b.style.width = Math.max(1, 100 * r.premium / max) + '%'; b.style.background = dash.colors[0]; bar.append(b);
+    tr.append(prEl('td', 'rank', String(r.rank)), name, prEl('td', 'num', d3.format(',')(r.policies)), prEl('td', 'num', prMoney(r.premium)), prEl('td', 'num', prPct(r.pct_of_policies)), bar);
+    tb.append(tr);
+  }
+});
+
+dash.draw('ret-help', (el) => { const d = dash.data('ret_latest'); const m = d.status === 'ok' && d.data[0] ? d.data[0].month : ''; el.textContent = 'Year-to-date book retention against the agency\'s 87% benchmark' + (m ? ', as of ' + prMonthName(m) : '') + '.'; });
+dash.draw('retention', (tb) => {
+  const d = dash.data('ret_latest');
+  tb.replaceChildren();
+  if (d.status !== 'ok' || !Array.isArray(d.data)) { if (d.status !== 'loading') { const tr = prEl('tr'); const td = prEl('td', null, 'Failed to load'); td.colSpan = 5; tr.append(td); tb.append(tr); } return; }
+  for (const r of d.data.slice().sort((a, b) => b.retention - a.retention)) {
+    const tr = prEl('tr'); tr.setAttribute('data-key', encodeURIComponent(r.code));
+    const name = prEl('td', null, r.agent); name.append(prEl('span', 'code', r.code));
+    tr.append(name, prEl('td', 'num pr-ret ' + (r.retention < r.benchmark ? 'below' : 'above'), prPct(r.retention)), prEl('td', 'num', d3.format(',')(r.starting_policies)), prEl('td', 'num', d3.format(',')(r.new_customers)), prEl('td', 'num', d3.format(',')(r.current_policies)));
+    tb.append(tr);
+  }
+});
+</script>
+<script>dash._runAll();</script></div></body></html>
